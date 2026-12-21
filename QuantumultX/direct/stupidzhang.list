@@ -18,19 +18,19 @@ HOST-SUFFIX,pk910.de,DIRECT
 
 
 ## tencent
-host-suffix, servicewechat.com, direct
-host-suffix, wechat.com, direct
-host-suffix, weixin.com, direct
-host-suffix, qq.com, direct
-host-suffix, qpic.cn, direct
-host-suffix, qlogo.cn, direct
-host-suffix, gtimg.cn, direct
+HOST-SUFFIX, servicewechat.com, direct
+HOST-SUFFIX, wechat.com, direct
+HOST-SUFFIX, weixin.com, direct
+HOST-SUFFIX, qq.com, direct
+HOST-SUFFIX, qpic.cn, direct
+HOST-SUFFIX, qlogo.cn, direct
+HOST-SUFFIX, gtimg.cn, direct
 
 # 微信云开发 / 腾讯云存储 / 远程资源 CDN
-host-suffix, tcloudbase.com, direct
-host-suffix, myqcloud.com, direct
-host-suffix, qcloud.com, direct
-host-suffix, qcloudimg.com, direct
-host-suffix, tencentcloudapi.com, direct
-host-suffix, tencent-cloud.net, direct
-host-suffix, tencent.com, direct
+HOST-SUFFIX, tcloudbase.com, direct
+HOST-SUFFIX, myqcloud.com, direct
+HOST-SUFFIX, qcloud.com, direct
+HOST-SUFFIX, qcloudimg.com, direct
+HOST-SUFFIX, tencentcloudapi.com, direct
+HOST-SUFFIX, tencent-cloud.net, direct
+HOST-SUFFIX, tencent.com, direct
