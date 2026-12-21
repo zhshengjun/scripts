@@ -15,3 +15,22 @@ HOST-KEYWORD,synology,DIRECT
 # speolia
 HOST-KEYWORD,pk910,DIRECT
 HOST-SUFFIX,pk910.de,DIRECT
+
+
+## tencent
+host-suffix, servicewechat.com, direct
+host-suffix, wechat.com, direct
+host-suffix, weixin.com, direct
+host-suffix, qq.com, direct
+host-suffix, qpic.cn, direct
+host-suffix, qlogo.cn, direct
+host-suffix, gtimg.cn, direct
+
+# 微信云开发 / 腾讯云存储 / 远程资源 CDN
+host-suffix, tcloudbase.com, direct
+host-suffix, myqcloud.com, direct
+host-suffix, qcloud.com, direct
+host-suffix, qcloudimg.com, direct
+host-suffix, tencentcloudapi.com, direct
+host-suffix, tencent-cloud.net, direct
+host-suffix, tencent.com, direct
