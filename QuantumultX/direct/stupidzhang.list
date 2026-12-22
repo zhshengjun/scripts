@@ -17,20 +17,19 @@ HOST-KEYWORD,pk910,DIRECT
 HOST-SUFFIX,pk910.de,DIRECT
 
 
-# 腾讯
-HOST-SUFFIX, servicewechat.com, direct
-HOST-SUFFIX, wechat.com, direct
-HOST-SUFFIX, weixin.com, direct
-HOST-SUFFIX, qq.com, direct
-HOST-SUFFIX, qpic.cn, direct
-HOST-SUFFIX, qlogo.cn, direct
-HOST-SUFFIX, gtimg.cn, direct
+# 腾讯 / 微信
+HOST-KEYWORD,wechat,DIRECT
+HOST-KEYWORD,tencent,DIRECT
+HOST-SUFFIX, weixin.com, DIRECT
+HOST-SUFFIX, qq.com, DIRECT
+HOST-SUFFIX, qpic.cn, DIRECT
+HOST-SUFFIX, qlogo.cn, DIRECT
+HOST-SUFFIX, qcloud.com, DIRECT
+HOST-SUFFIX, qcloudimg.com, DIRECT
+HOST-SUFFIX, gtimg.cn, DIRECT
 
-# 微信云开发 / 腾讯云存储 / 远程资源 CDN
-HOST-SUFFIX, tcloudbase.com, direct
-HOST-SUFFIX, myqcloud.com, direct
-HOST-SUFFIX, qcloud.com, direct
-HOST-SUFFIX, qcloudimg.com, direct
-HOST-SUFFIX, tencentcloudapi.com, direct
-HOST-SUFFIX, tencent-cloud.net, direct
-HOST-SUFFIX, tencent.com, direct
+HOST-SUFFIX, tcloudbase.com, DIRECT
+HOST-SUFFIX, myqcloud.com, DIRECT
+HOST-SUFFIX, cdn-go.cn, DIRECT
+HOST-SUFFIX, weixinbridge.com, DIRECT
+HOST-SUFFIX, tenpay.com, DIRECT
